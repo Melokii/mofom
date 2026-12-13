@@ -18,6 +18,10 @@ const links = [
     {
         name: "countries test",
         link: 'https://mofom.net/cacs/country_test'
+    },
+    {
+        name: 'Explore the US',
+        link: 'https//mofom.net/cacs/usaExplore'
     }
 ]
 

@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: blrg;
+}
+#map { height: 100vh; z-index: 0;}
+.infos {
+    padding: 1em;
+    background-color: #00000077;
+    position: fixed;
+    bottom: .5em;
+    left: .5em;
+    z-index: 10;
+    color: #fff;
+}
+#result {
+    font-size: 30px;
+    color: #00c3ff;
+}
+@font-face {
+    font-family: blrg;
+    src: url('https://mofom.net/font/Inter_18pt-Medium.ttf');
+}
