@@ -1,32 +1,31 @@
-const links = [
-    {
-        name: "2000+ free fonts",
-        link: "https://www.mediafire.com/folder/iqwqcm7d6xzi0/FREE_FONTS_(2100%2B_fonts)"
-    },
-    {
-        name: "Restroom Finder",
-        link: "https://mofom.net/cacs/restroomfinder"
-    },
-    {
-        name: "Fun Fact Center",
-        link: 'https://mofom.net/cacs/knowle'
-    },
-    {
-        name: "Fun Fact Center (cat version)",
-        link: 'https://mofom.net/cacs/knowle/cat'
-    },
-    {
-        name: "countries test",
-        link: 'https://mofom.net/cacs/country_test'
-    },
-    {
-        name: 'Explore the US',
-        link: 'https://mofom.net/cacs/usaExplore'
-    }
-]
+// const links = [
+//     {
+//         name: "2000+ free fonts",
+//         link: "https://www.mediafire.com/folder/iqwqcm7d6xzi0/FREE_FONTS_(2100%2B_fonts)"
+//     },
+//     {
+//         name: "Restroom Finder",
+//         link: "https://mofom.net/cacs/restroomfinder"
+//     },
+//     {
+//         name: "Fun Fact Center",
+//         link: 'https://mofom.net/cacs/knowle'
+//     },
+//     {
+//         name: "Fun Fact Center (cat version)",
+//         link: 'https://mofom.net/cacs/knowle/cat'
+//     },
+//     {
+//         name: "countries test",
+//         link: 'https://mofom.net/cacs/country_test'
+//     },
+//     {
+//         name: 'Explore the US',
+//         link: 'https://mofom.net/cacs/usaExplore'
+//     }
+// ]
 
 const links_array = [
-    ['MATADOR\'S TEXT COMPRESS HELPER', 'https://mofom.net/cacs/text_compress_beta'],
     ['Weather', 'https://mofom.net/cacs/weather'],
     ['2000+ free fonts', 'https://www.mediafire.com/folder/iqwqcm7d6xzi0/FREE_FONTS_(2100%2B_fonts)'],
     ["Restroom Finder", "https://mofom.net/cacs/restroomfinder"],
@@ -34,6 +33,7 @@ const links_array = [
     ["Fun Fact Center (cat version)", 'https://mofom.net/cacs/knowle/cat'],
     ["countries test", 'https://mofom.net/cacs/country_test'],
     ['Base defense Game', 'https://mofom.net/cacs/basedefence'],
+    ['Explore the US', 'https://mofom.net/cacs/usaExplore']
 ]
 
 const linkslist = document.getElementById("linkslist")
