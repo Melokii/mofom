@@ -21,7 +21,7 @@ const links = [
     },
     {
         name: 'Explore the US',
-        link: 'https//mofom.net/cacs/usaExplore'
+        link: 'https://mofom.net/cacs/usaExplore'
     }
 ]
 
