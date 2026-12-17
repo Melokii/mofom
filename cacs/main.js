@@ -26,7 +26,7 @@
 // ]
 
 const links_array = [
-    ['web dataWorkshop', 'https://mofom.net/cacs/tool_test']
+    ['web dataWorkshop', 'https://mofom.net/cacs/tool_test'],
     ['Weather', 'https://mofom.net/cacs/weather'],
     ['2000+ free fonts', 'https://www.mediafire.com/folder/iqwqcm7d6xzi0/FREE_FONTS_(2100%2B_fonts)'],
     ["Restroom Finder", "https://mofom.net/cacs/restroomfinder"],
