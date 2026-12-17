@@ -1,0 +1,35 @@
+body {
+    width: 100vw;
+    
+}
+#bodi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    /* grid-auto-rows: minmax(10em, auto); */
+    padding: 0 5em;
+}
+
+.tool {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.tool input,
+.tool textarea {
+    font-size: 1.2em;
+    padding: .5em;
+    cursor: text;
+}
+.tool button {
+    background-color: rgb(15, 103, 129);
+    color: #fff;
+    padding: 1em;
+    cursor: pointer;
+}
+.input_container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+}

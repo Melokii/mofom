@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MelokiTools</h1>
+    </header>
+    <div id="bodi">
+        <div class="tool" id="binary_number_tool">
+            <h2>Binary to regular number</h2>
+            <p>use space to separate each number, when you checked revert, it will convert number to binary</p>
+            <label for="revert"><input type="checkbox" class="revert_translate">revert</label>
+            <input type="text" class="tool_input">
+            <textarea name="tool_output" class="tool_output" disabled placeholder="OUTPUT WILL BE HERE"></textarea>
+            <button class="execute_button" id="binary_number_btn">EXECUTE</button>
+            <button class="execute_button" id="clr_bn">CLEAR</button>
+        </div>
+        
+        <div class="tool" id="ascii_string_tool">
+            <h2>ASCII to readable text</h2>
+            <p>use space to separate each number, when revert is checked, it will convert text to ascii with space separated</p>
+            <label for="revert"><input type="checkbox" class="revert_translate">revert</label>
+            <input type="text" class="tool_input">
+            <textarea name="tool_output" class="tool_output" disabled placeholder="OUTPUT WILL BE HERE"></textarea>
+            <button class="execute_button" id="ascii_string_btn">EXECUTE</button>
+            <button class="execute_button" id="clr_as">CLEAR</button>
+        </div>
+
+        <div class="tool" id="wheel_msg_tool">
+            <h2>wheel message decryption</h2>
+            <p>Find the letter in the outer alphabet that corresponds to a given letter in the inner alphabet. If output is not correct, try using "Reserve" checkbox and re-cauculate</p>
+            <label for="revert"><input type="checkbox" class="revert_translate">revert</label>
+            <div class="input_container">
+                <input type="text" class="tool_input_inn" placeholder="inner">
+                <span> = </span>
+                <input type="text" class="tool_input_otr" placeholder="outer">
+            </div>
+            <input type="text" class="tool_input" placeholder="encrypted message here">
+            <textarea name="tool_output" class="tool_output" disabled></textarea>
+            <button class="execute_button" id="wheel_msg_dec_btn">EXECUTE</button>
+            <button class="execute_button" id="clr_wm">CLEAR</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
